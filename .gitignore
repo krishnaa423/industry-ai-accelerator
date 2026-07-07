@@ -1,2 +1,6 @@
 build/
 *.vcd
+*.vvp
+__pycache__/
+*.pyc
+src/_vendor/bin/
